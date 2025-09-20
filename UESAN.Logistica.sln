@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UESAN.Logistica.API", "UESAN.Logistica.API\UESAN.Logistica.API.csproj", "{5841BFFA-1E7A-4E0C-84E7-B519DC0B5628}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5841BFFA-1E7A-4E0C-84E7-B519DC0B5628}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5841BFFA-1E7A-4E0C-84E7-B519DC0B5628}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5841BFFA-1E7A-4E0C-84E7-B519DC0B5628}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5841BFFA-1E7A-4E0C-84E7-B519DC0B5628}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9A782BDA-D183-4473-A475-EFF6D3DEDC39}
+	EndGlobalSection
+EndGlobal
